@@ -1,0 +1,75 @@
+<svg 
+  width="512" 
+  height="512" 
+  viewBox="0 0 512 512" 
+  fill="none" 
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <rect width="512" height="512" rx="96" fill="#0D0D0D" stroke="#1A1A1A" stroke-width="4"/>
+  
+  <defs>
+    <linearGradient id="armorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D30" />
+      <stop offset="50%" stop-color="#1E1E1F" />
+      <stop offset="100%" stop-color="#121212" />
+    </linearGradient>
+    <linearGradient id="orangeGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF8800" />
+      <stop offset="100%" stop-color="#FF3300" />
+    </linearGradient>
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <g fill="#161616" stroke="#262626" stroke-width="2">
+    <path d="M236 24h40v32h-40zM236 456h40v32h-40zM24 236h32v40H24zM456 236h32v40h-32z" />
+    <g transform="rotate(45 256 256)">
+      <path d="M238 26h36v30h-36zM238 456h36v30h-36zM26 238h30v36H26zM456 238h30v36h-30z" />
+    </g>
+    <g transform="rotate(22.5 256 256)">
+      <path d="M240 28h32v26h-32zM240 458h32v26h-32zM28 240h26v32H28zM458 240h26v32h-26z" />
+    </g>
+    <g transform="rotate(67.5 256 256)">
+      <path d="M240 28h32v26h-32zM240 458h32v26h-32zM28 240h26v32H28zM458 240h26v32h-26z" />
+    </g>
+  </g>
+
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#222222" stroke-width="12" />
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#ff6600" stroke-width="2" stroke-dasharray="8 16" opacity="0.4" />
+
+  <path d="M256 96 L395 176 L395 336 L256 416 L117 336 L117 176 Z" fill="url(#armorGrad)" stroke="#3F3F46" stroke-width="6" stroke-linejoin="miter" />
+
+  <path d="M140 190 L210 190 L256 236 M372 190 L302 190 L256 236 M256 416 V320" stroke="#27272A" stroke-width="3" stroke-linecap="round" />
+
+  <path 
+    d="M150 350 V165 L256 262 L362 165 V350 H310 V230 L256 282 L202 230 V350 H150 Z" 
+    fill="#18181B" 
+    stroke="#4D4D54" 
+    stroke-width="4" 
+    stroke-linejoin="miter" 
+  />
+
+  <path 
+    d="M176 330 V195 L256 272 L336 195 V330" 
+    stroke="url(#orangeGlow)" 
+    stroke-width="10" 
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+    filter="url(#neonGlow)"
+  />
+
+  <path d="M226 242 L256 212 L286 242" stroke="#FFFFFF" stroke-width="4" stroke-linecap="square" opacity="0.9" />
+
+  <circle cx="135" cy="185" r="5" fill="#52525B" stroke="#18181B" stroke-width="1.5" />
+  <circle cx="377" cy="185" r="5" fill="#52525B" stroke="#18181B" stroke-width="1.5" />
+  <circle cx="135" cy="325" r="5" fill="#52525B" stroke="#18181B" stroke-width="1.5" />
+  <circle cx="377" cy="325" r="5" fill="#52525B" stroke="#18181B" stroke-width="1.5" />
+  
+  <circle cx="256" cy="120" r="4" fill="#AA4400" />
+  <circle cx="256" cy="388" r="4" fill="#AA4400" />
+
+  <circle cx="256" cy="272" r="7" fill="#FFFFFF" filter="url(#neonGlow)" />
+  <circle cx="256" cy="272" r="3" fill="#FF8800" />
+</svg>
